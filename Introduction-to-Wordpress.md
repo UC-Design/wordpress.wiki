@@ -32,23 +32,25 @@ The wordpress theme files are written in PHP - another programming language - ho
 
 Go have a look at a demo Wordpress site I've installed [here](http://dev.beneb.com/testwp/), open up the inspector and have a look at the code. What do you see?
 
-<main id="main" class="large-8 medium-8 columns" role="main">
-		    
-			    			 
-					<!-- To see additional archive styles, visit the /parts directory -->
-					<article id="post-9" class="post-9 post type-post status-publish format-standard hentry category-uncategorized" role="article">					
-	<header class="article-header">
-		<h2><a href="http://dev.beneb.com/testwp/?p=9" rel="bookmark" title="My new post">My new post</a></h2>
-		<p class="byline">
-	Posted on September 8, 2016 by <a href="http://dev.beneb.com/testwp/?author=1" title="Posts by beneb" rel="author">beneb</a>  - <a href="http://dev.beneb.com/testwp/?cat=1" rel="category">Uncategorized</a></p>		</header> <!-- end article header -->
-					
-	<section class="entry-content" itemprop="articleBody">
-		<a href="http://dev.beneb.com/testwp/?p=9"></a>
-		<p>My new post!</p>
-	</section> <!-- end article section -->
-						
-	<footer class="article-footer">
-    	<p class="tags"></p>
-	</footer> <!-- end article footer -->				    						
-</article> 
+	<main id="main" class="large-8 medium-8 columns" role="main">
 
+		<!-- To see additional archive styles, visit the /parts directory -->
+		<article id="post-9" class="post-9 post type-post status-publish format-standard hentry category-uncategorized" role="article">					
+			<header class="article-header">
+				<h2><a href="http://dev.beneb.com/testwp/?p=9" rel="bookmark" title="My new post">My new post</a></h2>
+				<p class="byline">
+				Posted on September 8, 2016 by <a href="http://dev.beneb.com/testwp/?author=1" title="Posts by beneb" rel="author">beneb</a>  - <a href="http://dev.beneb.com/testwp/?cat=1" rel="category">Uncategorized</a></p>		
+			</header> <!-- end article header -->
+
+			<section class="entry-content" itemprop="articleBody">
+				<a href="http://dev.beneb.com/testwp/?p=9"></a>
+				<p>My new post!</p>
+			</section> <!-- end article section -->
+
+			<footer class="article-footer">
+				<p class="tags"></p>
+			</footer> <!-- end article footer -->				    						
+		</article> 
+	</main>
+
+That's right, plain ole-HTML. So how do I edit it? Well you don't really need to. To change the appearance, all you need to do is edit/ write some CSS.
