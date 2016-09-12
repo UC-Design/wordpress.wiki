@@ -2,8 +2,8 @@
 
 Wordpress is available in 2 versions. 
 
--Wordpress.com: basically a premium hosting setup with some limitations
--Wordpress.org: the software itself
+- Wordpress.com: basically a premium hosting setup with some limitations
+- Wordpress.org: the software itself
 
 I would avoid using Wordpress.com and instead install Wordpress on your own (paid) server.
 
@@ -16,7 +16,7 @@ These are normally linked together - however some people will register their dom
 
 Many hosts (pretty much all hosts) will allow you to add a domain on to your hosting package at the same time as when you buy it. Keep that in mind!
 
-##Hosting
+##Hosting/Getting a server
 Website hosting can be a murky world, there are lots of promises and deals that sound too good to be true - they often are. A few things to remember:
 - Don't be swayed by massive size quotas. Most websites would be much less than 15mb in size. So having 300GB is obviously a sales gimmick - they know you'd never reach it!
 - Watch out for the lowest price - many companies say things like 'Only 3.75 a month!' But that price is only valid if you buy 2-3 years up front! 
