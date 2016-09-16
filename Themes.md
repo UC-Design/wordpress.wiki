@@ -17,5 +17,41 @@ Personally, in my own work, I always find a simple base theme and build upon it.
 
 > A note about relying on paid themes - many people will take a paid theme, change the colours and go with it. But be careful using this approach as it can devalue the site as they often look very generic. 
 
-##Developing a theme
+##Theme types
+There are two ways to do this:
+1. Make a 'parent' theme
+2. Make a 'child' theme
 
+###A parent theme 
+A good way to think of this is as the uppermost theme - this is the theme that is controlling the appearance of your site.
+You can extend a parent theme by creating a child theme (see below). 
+
+Or, importantly, if you are creating a highly customised theme then you would make all changes to the parent theme files. This is what the Underscores starter theme is designed for.
+
+[Read more here](http://www.wpbeginner.com/glossary/parent-theme/)
+
+###A child theme
+A child theme inherits functionality of a parent theme, and allows you to build upon it. If you were just focusing on styling the site, with a few changes to the HTML output then you should create, and edit, a child theme. [Read WP docs](https://codex.wordpress.org/Child_Themes)
+
+On the other hand, if you were making  more substantial site that involved a lot of custom functionality then you should make your own 'parent' theme.
+
+##Developing the theme
+A few steps to get into the development (assuming you've already installed wordpress locally or on a server).
+
+###Child theme process
+1. Upload both the parent and child theme files - (Appearance > Themes)
+2. Activate the child theme
+3. Ensure all the settings are right - some themes will include some customisation options
+4. Open the main site in your browser window
+5. Open the CSS in another window
+6. Start implementing your design 
+
+> Remember, Wordpress will output simple HTML and CSS, so you just need to edit it accordingly. As you start moving through the process you might need to edit the HTML - refer to the [wordpress docs](https://developer.wordpress.org/themes/basics/template-hierarchy/) to see what pages to edit. Also covered in a bit more detail lower down this page
+
+###Parent theme process
+1. If you are editing a parent theme, you will probably want to change the name of the theme so you can actually find it. Go into the 'style.css' file and update the text accordingly.
+2. Zip the whole folder and install the theme via the Wordpress interface (Appearance > Themes)
+3. Activate your new theme
+4. Open the main site in your browser window
+5. Open the CSS in another window
+6. Start implementing your design 
