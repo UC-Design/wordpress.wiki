@@ -46,7 +46,7 @@ A few steps to get into the development (assuming you've already installed wordp
 5. Open the CSS in another window
 6. Start implementing your design 
 
-> Remember, Wordpress will output simple HTML and CSS, so you just need to edit it accordingly. As you start moving through the process you might need to edit the HTML - refer to the [wordpress docs](https://developer.wordpress.org/themes/basics/template-hierarchy/) to see what pages to edit. Also covered in a bit more detail lower down this page
+> Remember, Wordpress will output simple HTML and CSS, so you just need to edit it accordingly. As you start moving through the process you might need to edit the HTML - refer to the [wordpress docs](https://developer.wordpress.org/themes/basics/template-hierarchy/) to see what pages to edit.
 
 ###Parent theme process
 1. If you are editing a parent theme, you will probably want to change the name of the theme so you can actually find it. Go into the 'style.css' file and update the text accordingly.
@@ -55,3 +55,8 @@ A few steps to get into the development (assuming you've already installed wordp
 4. Open the main site in your browser window
 5. Open the CSS in another window
 6. Start implementing your design 
+
+##Then what?
+It's really a process of jumping in and seeing what you can do. What can you change? What does what? Play around and you will get the hang of it quickly. 
+
+Wordpress has a huge development community and as a result there is a lot of information freely available online. If you need help, or want to read more about themes, start with the [Wordpress Theme Docs](https://developer.wordpress.org/themes/).
