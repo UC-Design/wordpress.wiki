@@ -13,6 +13,8 @@ Personally, in my own work, I always find a simple base theme and build upon it.
 - [Roots: Sage](https://roots.io/sage/) HTML5 using boilerplate and bootstrap
 - [Joints WP](http://jointswp.com) HTML5 using Zurb's foundation framework
 - [Underscores](http://underscores.me) Designed to be hacked - lightweight
+- [WP Skeleton](https://github.com/wycks/WP-Skeleton-Theme) - uses Skeleton theme 
+- [WP Bootstrap](https://github.com/arnabwahid/wordpress-bootstrap) - uses Bootstrap as a base
 - Find more here: [21 Best starter themes](http://www.wpbeginner.com/wp-themes/21-best-wordpress-starter-themes-for-developers/)
 
 > A note about relying on paid themes - many people will take a paid theme, change the colours and go with it. But be careful using this approach as it can devalue the site as they often look very generic. 
